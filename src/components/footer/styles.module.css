@@ -1,0 +1,65 @@
+.footer {
+  background-color: #232425;
+  padding: 73px 13% 48px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.contactsBox {
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+}
+
+.contactsInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+h3 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 81%;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 81%;
+}
+
+.privates {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 81%;
+  padding-top: 75px;
+}
+
+.footerRight {
+  display: flex;
+  flex-direction: column;
+  gap: 170px;
+}
+
+.icons {
+  display: flex;
+  gap: 26px;
+  justify-content: end;
+}
+
+input {
+  background-color: #232425;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  width: 100%;
+  min-width: 407px;
+  padding: 15px 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 81%;
+}
