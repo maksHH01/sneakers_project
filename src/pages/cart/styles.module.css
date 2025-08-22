@@ -1,0 +1,76 @@
+.cart {
+  padding: 50px 13% 50px;
+  min-height: calc(100vh - 150px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.cartDisplay {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.cartContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mainLinea {
+  border: none;
+  height: 1px;
+  background-color: #eaeaea;
+  margin: 50px 0 114px 0;
+}
+
+.scoreContainer {
+  max-width: 388px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fafafa;
+  padding: 26px 55px 43px 28px;
+}
+
+.line {
+  background-color: rgba(0, 0, 0, 0.5);
+  margin: 65px 0px 15px 0px;
+}
+
+.scoreTitle {
+  color: #000;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 41px;
+}
+
+.scoreList {
+  list-style: none;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 97.959%;
+  display: flex;
+  flex-direction: column;
+  gap: 41px;
+}
+
+.scoreElement {
+}
+
+.scorePrice {
+  color: #2d2d2d;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding-bottom: 12px;
+}
+
+.totalPrice {
+  color: #000;
+  font-size: 24px;
+  font-weight: 700;
+}

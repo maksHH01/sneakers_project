@@ -1,9 +1,21 @@
+import styles from "./styles.module.css";
 import { useState, useEffect } from "react";
 import { BASE_URL } from "../../context/cartContext";
 import axios from "axios";
+import newsBanner from "../../assets/images/Banner.png";
+import ProductCard from "../../components/productCard";
+import Toast from "../../components/Toast/index.jsx";
 
 function Main() {
   const [products, setProducts] = useState([]);
+  const [toastMessage, setToastMessage] = useState("");
+  const [showToast, setShowToast] = useState(false);
+
+  const showNotification = (message) => {
+    setToastMessage(message);
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 1500);
+  };
 
   async function fetchProducts() {
     try {
@@ -20,20 +32,28 @@ function Main() {
 
   return (
     <main>
-      {/* <News /> */}
-      <h1>Товары</h1>
       <div>
-        {products.map(({ id, name, image, price }) => {
-          // <ProductCard>
-          return (
-            <div key={id}>
-              <h1>{name}</h1>
-              <img src={products[0].image} alt="" />
-              <h2>Price: {price}</h2>
-            </div>
-          );
-        })}
+        <img
+          className={styles.newsBannerImg}
+          src={newsBanner}
+          alt="newsbanner"
+        />
       </div>
+      <div className={styles.cardsContainer}>
+        <h1>Товары</h1>
+        <hr className={styles.line} />
+        <div className={styles.cardsDisplay}>
+          {products.map((product) => (
+            <div key={product.id} className={styles.cardWrapper}>
+              <ProductCard
+                product={product}
+                showNotification={showNotification}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+      <Toast message={toastMessage} show={showToast} />
     </main>
   );
 }

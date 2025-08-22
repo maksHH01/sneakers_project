@@ -1,23 +1,20 @@
-import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import Header from "./components/header";
+import Footer from "./components/footer";
 import Main from "./pages/main";
 import Cart from "./pages/cart";
-import Contacts from "./pages/contacts";
 import CartProvider from "./context/cartContext";
 
 function App() {
   return (
     <CartProvider>
-      <div>
-        <Header />
-        <Routes>
-          <Route path="/" element={<Main />} />
-          <Route path="/cart" element={<Cart />} />
-          <Route path="/contacts" element={<Contacts />} />
-          <Route path="*" element={<h1>404 Page Not Found</h1>} />
-        </Routes>
-      </div>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Main />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="*" element={<h1>404 Page Not Found</h1>} />
+      </Routes>
+      <Footer />
     </CartProvider>
   );
 }

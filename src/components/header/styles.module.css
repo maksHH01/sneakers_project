@@ -5,14 +5,47 @@
   align-items: center;
   padding: 43px 13%;
   color: white;
-  nav {
-    display: flex;
-    gap: 64px;
-    a {
-      color: white;
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 600;
-    }
-  }
+}
+
+.header nav {
+  display: flex;
+  gap: 64px;
+}
+
+.link {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s ease;
+  position: relative;
+}
+.link:hover {
+  color: #fff;
+}
+.link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.active {
+  color: #fff;
+}
+
+.active::after {
+  width: 100%;
+}
+
+.title {
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  color: white;
 }
