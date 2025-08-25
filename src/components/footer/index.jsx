@@ -29,9 +29,22 @@ function Footer() {
             <img src={inst} alt="InstagramLogo" />
           </a>
         </div>
-        <div>
-          <input type="email" placeholder="Введите свой email:" />
-        </div>
+
+        <form
+          className={styles.subscribeForm}
+          onSubmit={(e) => {
+            e.preventDefault();
+          }}
+        >
+          <input
+            className={styles.inputStyles}
+            type="email"
+            id="subscribeEmail"
+            name="email"
+            placeholder="Введите свой email"
+            required
+          />
+        </form>
       </div>
     </footer>
   );

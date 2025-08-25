@@ -1,0 +1,9 @@
+.newsContainer {
+  width: 100%;
+}
+
+.newsBannerImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}

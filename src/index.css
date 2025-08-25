@@ -7,3 +7,10 @@
   font-style: normal;
   line-height: normal;
 }
+
+.flexContainer {
+  /* max-width: 1920px; */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
