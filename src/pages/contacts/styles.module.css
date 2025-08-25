@@ -1,0 +1,169 @@
+.contactsContainer {
+  padding: 50px 13% 50px;
+  min-height: 100vh;
+}
+
+.contactsTitle {
+  color: #000;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.mainLinea {
+  border: none;
+  height: 1px;
+  background-color: #eaeaea;
+  margin: 50px 0 114px 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-left: 20px;
+}
+
+.listElement::marker {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.link {
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 81%;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #000;
+}
+
+.contactsDisplay {
+  display: flex;
+  gap: 79px;
+  margin-top: 67px;
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 768px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+  width: 100%;
+}
+
+.inputs {
+  display: flex;
+  gap: 39px;
+  width: 100%;
+}
+
+.inputStyle {
+  border-radius: 10px;
+  background: #fafafa;
+  border: none;
+  padding: 25px 21px 26px 21px;
+  /* max-width: 364px;
+  flex: 1 1 364px; */
+  width: 100%;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 81%;
+  transition: all 0.3s ease;
+}
+
+.inputStyle:focus {
+  border-color: #090d1a;
+  box-shadow: 0 0 0 3px rgba(9, 13, 26, 0.1);
+  outline: none;
+}
+
+.textArea {
+  border-radius: 10px;
+  background: #fafafa;
+  border-style: none;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 81%;
+  padding: 28px 21px 73px 21px;
+  resize: none;
+  outline: none;
+  /* max-width: 767px; */
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.textArea:focus {
+  border-color: #090d1a;
+  box-shadow: 0 0 0 3px rgba(9, 13, 26, 0.1);
+}
+
+.button {
+  border-radius: 10px;
+  background: #090d1a;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 81%;
+  padding: 21px 25px;
+  max-width: 131px;
+  align-self: flex-end;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.button:hover {
+  background: #1a2133;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.socialsBox {
+  border-radius: 10px;
+  background: #fafafa;
+  padding: 18px 65px 72px 65px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+  max-height: 232px;
+  transition: background-color 0.3s ease;
+}
+
+.title {
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 81%;
+  opacity: 0.8;
+}
+
+.sicialsList {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.linksStyles {
+  display: inline-block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.linksStyles:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}

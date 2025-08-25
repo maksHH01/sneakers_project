@@ -1,9 +1,9 @@
 .cart {
   padding: 50px 13% 50px;
-  min-height: calc(100vh - 150px);
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-height: 100vh;
 }
 .cartDisplay {
   display: flex;
@@ -58,9 +58,6 @@
   gap: 41px;
 }
 
-.scoreElement {
-}
-
 .scorePrice {
   color: #2d2d2d;
   font-size: 14px;
@@ -73,4 +70,32 @@
   color: #000;
   font-size: 24px;
   font-weight: 700;
+}
+
+.emptyCart {
+  text-align: center;
+}
+
+.emptyCartP {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.toProductsButton {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 24px;
+  background-color: #090d1a;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.toProductsButton:hover {
+  background-color: #1a2133;
+  transform: translateY(-2px);
 }

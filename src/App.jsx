@@ -4,17 +4,20 @@ import Footer from "./components/footer";
 import Main from "./pages/main";
 import Cart from "./pages/cart";
 import CartProvider from "./context/cartContext";
+import Contacts from "./pages/contacts";
 
 function App() {
   return (
     <CartProvider>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Main />} />
-        <Route path="/cart" element={<Cart />} />
-        <Route path="*" element={<h1>404 Page Not Found</h1>} />
-      </Routes>
-      <Footer />
+      <div className="flexContainer">
+        <Header />
+        <Routes>
+          <Route path="/" element={<Main />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/contacts" element={<Contacts />} />
+        </Routes>
+        <Footer />
+      </div>
     </CartProvider>
   );
 }
